@@ -49,7 +49,6 @@ I integrate AI tools into practical software engineering workflows, with an emph
 - Prompt and context engineering for repository-level development tasks
 - Codebase analysis using knowledge graphs and repository indexing
 - Automation of repetitive engineering and documentation tasks
-- Human-in-the-loop verification of AI-generated changes
 
 Tools and approaches: OpenAI Codex, AI coding agents, Graphify, and custom engineering workflows.
 
