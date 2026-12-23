@@ -55,6 +55,23 @@ Tools and approaches: OpenAI Codex, AI coding agents, Graphify, and custom engin
 
 ## Featured projects
 
+### KAIROS | AI-enabled membership and content platform
+
+A modular WordPress-based platform combining intelligent content management, membership workflows, multilingual publishing, and integrated communication.
+
+**My contribution:** Software architecture and full-stack development, including:
+
+- Modular plugin architecture using PHP, OOP, MVC, and REST APIs.
+- Responsive frontend interfaces and custom WordPress components.
+- Role-based access control, member onboarding, and account management.
+- OpenAI API integration for AI-assisted content and workflow automation.
+- Messaging, notifications, and multilingual content workflows.
+- Performance optimization, integration testing, and maintainable development practices.
+
+**Tech stack:** JavaScript, React, PHP, WordPress, MySQL, REST APIs, OpenAI API, Docker.
+
+*Private repository.*
+
 ### [Everframes Photography](https://everframes.xo.je)
 A multilingual photography portfolio and service website. The project includes responsive design, WordPress customization, multilingual content, galleries, contact forms, and booking-related functionality.
 
