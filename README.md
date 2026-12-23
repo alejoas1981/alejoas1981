@@ -40,18 +40,6 @@ My current interests include software architecture, AI-assisted software enginee
 
 Additional experience: TypeScript, Twig, SASS, Node.js, PHP, SQL, MySQL, REST APIs, ESLint, Stylelint, and automated testing.
 
-## AI-assisted engineering & automation
-
-I integrate AI tools into practical software engineering workflows, with an emphasis on controlled execution, code quality, and human review.
-
-- AI-assisted development, debugging, refactoring, and code review
-- Coding agents, custom agent skills, reusable instructions, and workflow hooks
-- Prompt and context engineering for repository-level development tasks
-- Codebase analysis using knowledge graphs and repository indexing
-- Automation of repetitive engineering and documentation tasks
-
-Tools and approaches: OpenAI Codex, AI coding agents, Graphify, and custom engineering workflows.
-
 ## Featured projects
 
 ### [KAIROS](https://kairosevolution.org/) | AI-enabled membership and content platform
