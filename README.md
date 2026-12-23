@@ -55,7 +55,7 @@ Tools and approaches: OpenAI Codex, AI coding agents, Graphify, and custom engin
 
 ## Featured projects
 
-### KAIROS | AI-enabled membership and content platform
+### [KAIROS](https://kairosevolution.org/) | AI-enabled membership and content platform
 
 A modular WordPress-based platform combining intelligent content management, membership workflows, multilingual publishing, and integrated communication.
 
@@ -82,7 +82,7 @@ A developer tool designed to synchronize local project files with remote environ
 
 | Period | Role | Organization |
 | --- | --- | --- |
-| Dec 2026 – Present | Software Architect & Full-Stack Developer | KAIROS (Independent project) |
+| Dec 2026 – Present | Software Architect & Full-Stack Developer | [KAIROS](https://kairosevolution.org/) (Independent project) |
 | 2015 – Present | Senior Front-End Developer | Large-scale video platform (MindGeek / Aylo) |
 | 2015 – 2016 | Front-End Developer | DistantJob |
 | 2014 – 2015 | UI Developer | BeKitzur Consulting & Development |
