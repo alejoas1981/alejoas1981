@@ -82,6 +82,7 @@ A developer tool designed to synchronize local project files with remote environ
 
 | Period | Role | Organization |
 | --- | --- | --- |
+| Dec 2026 – Present | Software Architect & Full-Stack Developer | KAIROS (Independent project) |
 | 2015 – Present | Senior Front-End Developer | Large-scale video platform (MindGeek / Aylo) |
 | 2015 – 2016 | Front-End Developer | DistantJob |
 | 2014 – 2015 | UI Developer | BeKitzur Consulting & Development |
